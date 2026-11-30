@@ -8,7 +8,7 @@
 import fs from "node:fs";
 
 const MESSAGE =
-  "Monday is eventually consistent \u2014 it shows up Tuesday.";
+  "Monday is eventually consistent. It shows up Tuesday.";
 
 // The gate takes UTF-8 text of 1 to 160 characters, not only whitespace:
 // refuse to write a line that could not pass it.

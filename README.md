@@ -8,9 +8,9 @@ A make.fun entry for [The Monday Excuse Line](https://make.fun/bounty/u-kiencx-t
 
 The program (`main.ts`, Node 22) writes one text to `/output/entry.txt`:
 
-> Monday is eventually consistent — it shows up Tuesday.
+> Monday is eventually consistent. It shows up Tuesday.
 
-54 characters, inside the 1–160 gate. Deterministic: two runs produce byte-identical output (sha256 `8a07555853aedc750a70c659b6bef3f40ea00bfd2c974a68c48fedb29c497e7d`).
+53 characters, inside the 1–160 gate. Deterministic: two runs produce byte-identical output (sha256 `376ba492f57ada72d3235ce3fc356068963e9aa5037e5e80010feb19c0466131`).
 
 ## Why this line
 
